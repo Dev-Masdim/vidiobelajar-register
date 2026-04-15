@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      .
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- styles -->
+    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register</title>
+  </head>
+  <body>
+    <!-- navbar Start-->
+    <nav class="navbar">
+      <a href="#" class="navbar-logo">vidio<span>belajar</span></a>
+    </nav>
+    <!-- navbar End-->
+
+    <!-- Form Start -->
+    <div class="container">
+      <div class="form-container">
+        <div class="form-header">
+          <h1>Pendaftarn Akun</h1>
+          <p>Yuk, daftarkan akunmu sekarang juga!</p>
+        </div>
+        <form class="form-box">
+          <div class="input-group">
+            <input type="email" id="email" class="input-field" required />
+            <label for="email" class="floating-label">E-mail</label>
+          </div>
+          <div class="input-group">
+            <input type="password" id="password" class="input-field" required />
+            <label for="password" class="floating-label">Kata Sandi</label>
+            <div class="eye-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-eye-off-icon lucide-eye-off"
+              >
+                <path
+                  d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49"
+                />
+                <path d="M14.084 14.158a3 3 0 0 1-4.242-4.242" />
+                <path
+                  d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143"
+                />
+                <path d="m2 2 20 20" />
+              </svg>
+            </div>
+          </div>
+          <div class="input-group checkbox-group">
+            <div class="form-col remember-me">
+              <input
+                type="checkbox"
+                id="remember-me-checkbox"
+                class="checkbox-field"
+              />
+              <label for="remember-me-checkbox">Remember me</label>
+            </div>
+            <div class="form-col">
+              <a href="#" class="form-link">Lupa Password?</a>
+            </div>
+          </div>
+
+          <button type="submit" class="form-btn form-btn--submit">Masuk</button>
+          <button type="submit" class="form-btn form-btn--daftar">
+            Daftar
+          </button>
+        </form>
+
+        <div class="form-devider">
+          <p>atau</p>
+        </div>
+        <div class="form-bottom">
+          <div class="form-socials">
+            <button class="form-btn form-btn--social">
+              <img
+                src="assets/image/google.svg"
+                class="btn-icon"
+                alt="Sosial Icon"
+              />
+              Masuk dengan Google
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Form End -->
+  </body>
+</html>
