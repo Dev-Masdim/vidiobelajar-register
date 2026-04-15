@@ -49,9 +49,9 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 100vh;
-  padding: 20px;
+  min-height: 100vh;
   padding-top: 80px;
+  box-sizing: border-box;
 }
 
 .form-container {
